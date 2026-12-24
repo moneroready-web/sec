@@ -1,0 +1,27 @@
+🔥 Cybersecurity: top stories on 24 December
+
+1️⃣ ServiceNow: a zero-day in AI Platform
+CVE-2026-138442 allows code execution without a login. It was exploited before the patch. CISA gave US agencies until December 25. Self-hosted? Update now.
+
+2️⃣ About 9,100 malicious AI agent skills
+Fakes on skills.sh gamed the rankings and, on Windows, installed a stealer for passwords and crypto wallets. Some passed all three of the site's scanners. Read scripts before installing.
+
+3️⃣ The AI-Hulud worm
+It spreads with stolen GitHub tokens and hides in AI agent configs. About 385 infected repositories counted. Check Claude Code and Gemini CLI hooks, Cursor rules and VS Code tasks.
+
+4️⃣ A skimmer in DigiCert's cart
+Card-stealing code arrived through a third-party translation service. Paid there in the past 30 days? Check your statement.
+
+5️⃣ Demon Cookies vs Microsoft 365
+Phishing disguised as Adobe Sign steals the session after MFA. Defense: passkeys or FIDO2.
+
+6️⃣ CISA: 22 exploited flaws in one day
+Cisco ASA/FTD, FortiWeb, F5, SAP, Veeam. Start with anything facing the internet.
+
+7️⃣ Major incidents
+✈️ Changi Airport: data of 1.7 million passengers, including passport details
+🔋 LG Energy Solution: all 15 plants halted after an attack
+
+✅ Before the holidays: patch, rotate tokens, check your AI agents, put someone on call.
+
+#cybersecurity #infosec #AI #zeroday

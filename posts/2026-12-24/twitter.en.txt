@@ -1,0 +1,33 @@
+🔥 Cybersecurity on 24 December: a ServiceNow zero-day, 9,100 malicious AI agent skills, a worm in agent configs, a skimmer at DigiCert and phishing that gets past MFA.
+
+The short version 🧵 #infosec
+---
+1/ ServiceNow AI Platform: CVE-2026-138442, code execution without a login. Exploited before the patch. CISA gave US agencies until December 25.
+
+Self-hosted? Update now.
+---
+2/ JFrog found about 9,100 malicious AI agent skills on skills.sh. They gamed the rankings and, on Windows, installed a password and crypto wallet stealer. Some passed all three scanners.
+
+Read scripts before installing.
+---
+3/ The AI-Hulud worm lives in AI agent configs and spreads with stolen GitHub tokens. About 385 repos counted.
+
+Check Claude Code and Gemini CLI hooks, Cursor rules and VS Code tasks.
+---
+4/ A card skimmer was found in DigiCert's shopping cart. It came in through a third-party translation service and sent data out over WebRTC.
+
+Paid there in the past 30 days? Check your statement.
+---
+5/ Demon Cookies: Microsoft 365 phishing disguised as Adobe Sign. It steals your session after you approve MFA.
+
+Defense: passkeys or FIDO2.
+---
+6/ CISA added 22 exploited flaws to KEV in one day: Cisco ASA/FTD, FortiWeb, F5 BIG-IP, SAP, Veeam.
+
+Patch internet-facing systems first, and look for signs of compromise.
+---
+7/ December's incidents:
+✈️ Changi: data of 1.7M passengers, including passport details
+🔋 LG Energy Solution: all 15 plants halted after an attack
+
+Before the holidays: patch, rotate tokens, put someone on call.

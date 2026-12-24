@@ -1,0 +1,23 @@
+🧨 Why AI jailbreaks are dangerous
+
+A jailbroken chatbot says something it shouldn't. A jailbroken AI agent with a terminal, email and tokens can do something it shouldn't. In your name.
+
+🔓 Jailbreak: someone talks the model into breaking its own rules.
+💉 Prompt injection: commands are hidden in an email, website or repository, and you never see them.
+
+📌 Example: according to the AI Incident Database, an unknown group posed as penetration testers, got past the safeguards of Claude and ChatGPT, and used them against Mexican government agencies.
+
+🛡 What to do:
+• give agents the least privilege possible
+• keep secrets out of prompts
+• approve payments, deletion and sending by hand
+• run code in a sandbox
+• log every action
+
+❗️ "Never do X" in a system prompt is not protection.
+
+Build the system so that a successful jailbreak breaks nothing important.
+
+What is the worst thing your AI agent could do right now? 👇
+
+#AI #cybersecurity #LLM #infosec

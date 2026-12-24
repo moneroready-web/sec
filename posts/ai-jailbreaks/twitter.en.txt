@@ -1,0 +1,24 @@
+🧨 A jailbroken chatbot says something it shouldn't. A jailbroken AI agent with a terminal, email and tokens can do something it shouldn't. In your name.
+
+Why it matters and how to defend 🧵
+---
+1/ Jailbreak: someone talks the model into breaking its own rules.
+
+Prompt injection: commands are hidden in an email, website or repo. You never even see them.
+---
+2/ Example: per the AI Incident Database, an unknown group posed as penetration testers, got past the safeguards of Claude and ChatGPT, and used them against Mexican government agencies.
+---
+3/ "Never do X" in a system prompt is not protection.
+
+Protection is when the model simply can't do harm: no permissions, no secrets, no way out to the network.
+---
+4/ The minimum for an AI agent:
+• only the permissions it needs
+• short-lived tokens
+• a sandbox
+• human approval for payments, deletion and sending
+• an action log
+---
+5/ Build the system so that a successful jailbreak breaks nothing important.
+
+What is the worst thing your agent could do right now? #AI #infosec
