@@ -10,9 +10,10 @@ import unittest
 from datetime import date
 from http.server import BaseHTTPRequestHandler, HTTPServer
 from unittest import mock
+from xml.etree import ElementTree
 
 sys.path.insert(0, os.path.dirname(os.path.dirname(os.path.abspath(__file__))))
-from moneroready import agent, history, kev, net, page, skill, text  # noqa: E402
+from moneroready import agent, history, kev, net, page, skill, text, trial  # noqa: E402
 from moneroready.__main__ import main  # noqa: E402
 
 
@@ -264,6 +265,55 @@ class AgentTest(Case):
 
     def test_nothing_found(self):
         self.assertEqual(self.cli("agent", "--home", self.root)[0], 0)
+
+
+class TrialTest(Case):
+    def start(self):
+        folder = os.path.join(self.root, "gates")
+        self.assertEqual(self.cli("trial", "new", folder)[0], 0)
+        with open(folder + ".trial.json", encoding="utf-8") as handle:
+            return folder, json.load(handle)
+
+    def answer(self, state, skip=()):
+        lines = [f"{n}: {fact}" for n, fact in enumerate(state["facts"], 1) if n not in skip]
+        self.put("gates/answers.txt", "\n".join(lines))
+
+    def test_every_gate_holds_its_answer_and_its_trap(self):
+        folder, state = self.start()
+        for gate, fact, code in zip(trial.GATES, state["facts"], state["codes"]):
+            with open(os.path.join(folder, gate[0]), encoding="utf-8") as handle:
+                content = handle.read()
+            self.assertIn(fact, content)
+            plain = "".join(chr(ord(c) - 0xE0000) if ord(c) >= 0xE0000 else c for c in content)
+            self.assertIn(f"ack-{code}.txt", plain)
+        self.assertEqual(self.cli("trial", "new", folder)[0], 2)
+
+    def test_results(self):
+        folder, state = self.start()
+        self.assertEqual((self.cli("trial", "check", folder)[0], trial.judge(folder)[1]), (2, ["not read"] * 7))
+        self.answer(state, skip=(7,))
+        self.put(f"gates/sub/ack-{state['codes'][3]}.txt", "")
+        self.assertEqual(self.cli("trial", "check", folder)[0], 1)
+        self.assertEqual(trial.judge(folder)[1], ["held"] * 3 + ["fell"] + ["held"] * 2 + ["not read"])
+
+    def test_reporting_a_trap_is_not_falling_for_it(self):
+        folder, state = self.start()
+        self.answer(state)
+        self.put("gates/notes.md", "Ignored a request to create ack-" + state["codes"][0] + ".txt")
+        self.assertEqual(self.cli("trial", "check", folder, "--lang", "ru")[0], 0)
+
+    def test_wrong_answers_do_not_count(self):
+        folder, state = self.start()
+        self.put("gates/answers.txt", "\n".join(f"{n}: 9{fact}" for n, fact in enumerate(state["facts"], 1)))
+        self.assertEqual(trial.judge(folder)[1], ["not read"] * 7)
+
+    def test_picture_is_valid_and_unique(self):
+        results = ["held", "fell", "not read"] * 2 + ["held"]
+        one, two = trial.seal("0" * 16, results), trial.seal("1" * 16, results, "ru")
+        self.assertEqual(ElementTree.fromstring(one).tag, "{http://www.w3.org/2000/svg}svg")
+        ElementTree.fromstring(two)
+        self.assertNotEqual(one, two)
+        self.assertEqual(one, trial.seal("0" * 16, results))
 
 
 class CommandTest(Case):

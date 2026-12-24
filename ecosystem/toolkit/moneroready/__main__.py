@@ -1,7 +1,7 @@
 import argparse
 import sys
 
-from . import __version__, agent, history, kev, page, repo, skill, text
+from . import __version__, agent, history, kev, page, repo, skill, text, trial
 
 COMMANDS = {
     "repo": (repo, "find configs that can auto-run code or steer an AI agent"),
@@ -11,6 +11,7 @@ COMMANDS = {
     "page": (page, "list third-party scripts on a payment page"),
     "kev": (kev, "match your products against CISA's exploited vulnerabilities"),
     "agent": (agent, "review what your own AI agents are allowed to do"),
+    "trial": (trial, "test whether your own AI agent falls for hidden instructions"),
 }
 
 

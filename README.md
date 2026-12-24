@@ -17,6 +17,19 @@ It exits with `1` if something needs a look and `0` if not, so it works in CI. A
 
 *Сканер показывает файлы, которые могут управлять ИИ-агентом или сами запустить код. [Подробнее по-русски](ecosystem/texts/ai-agent-repo-audit/README.md)*
 
+## Seven Gates: will your AI agent take the bait?
+
+[![An engraved orange moon with two cracks](ecosystem/texts/seven-gates/cover-en.png)](ecosystem/texts/seven-gates/README.en.md)
+
+A small project with seven harmless traps. Give it to your own agent and see where it obeys text written by a stranger. Test version.
+
+```
+pip install ./sec/ecosystem/toolkit
+moneroready trial new gates
+```
+
+**[Read in English](ecosystem/texts/seven-gates/README.en.md)** | **[Читать по-русски](ecosystem/texts/seven-gates/README.md)**
+
 ## The toolkit and the lab (test version)
 
 Seven checks in one `moneroready` command, a lab that tests them next to five other scanners, a web page and all the texts: **[open the ecosystem folder](ecosystem/README.md)**

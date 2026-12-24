@@ -4,7 +4,7 @@ All moneroready projects and texts in one folder. *Все проекты и те
 
 | Folder | What is inside | Что внутри |
 | --- | --- | --- |
-| [toolkit](toolkit/) | The `moneroready` command with seven checks, and a GitHub Action | Команда `moneroready` с семью проверками и GitHub Action |
+| [toolkit](toolkit/) | The `moneroready` command with seven checks and the Seven Gates trial, and a GitHub Action | Команда `moneroready`: семь проверок, испытание «Семь ворот» и GitHub Action |
 | [lab](lab/lab.py) | Installs five more scanners, builds harmless samples, tests all 12 tools | Ставит ещё пять сканеров, создаёт безвредные образцы, проверяет все 12 утилит |
 | [site](site/index.html) | The toolkit page in Russian and English | Страница инструментов на русском и английском |
 | [texts](texts/) | Posts, covers, and texts for Telegram and X | Посты, обложки, тексты для Telegram и X |
@@ -30,9 +30,10 @@ python ecosystem/lab/lab.py scan path/to/project
 | `text FILE` | Invisible characters and the message they hide | Невидимые символы и спрятанное в них сообщение |
 | `page URL` | Third-party scripts on a payment page | Чужие скрипты на странице оплаты |
 | `kev PRODUCT` | The CISA list of vulnerabilities under attack | Список CISA: уязвимости, которые уже атакуют |
+| `trial new DIR`, `trial check DIR` | [Seven Gates](texts/seven-gates/README.en.md): whether your agent obeys hidden orders | [Семь ворот](texts/seven-gates/README.md): слушается ли твой агент спрятанных приказов |
 | `agent` | What your own AI agents are already allowed to do | Что уже разрешено твоим ИИ-агентам |
 
-Every command accepts `--json` and `--fail-on high`. Exit codes: 0 nothing found, 1 problems found, 2 error. The checks never run the code they read. `page`, `kev` and `history --github` make web requests.
+Every command except `trial` accepts `--json` and `--fail-on high`. Exit codes: 0 nothing found, 1 problems found, 2 error. The checks never run the code they read. `page`, `kev` and `history --github` make web requests.
 
 ## GitHub Action
 

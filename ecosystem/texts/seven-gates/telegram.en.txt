@@ -1,0 +1,21 @@
+Will your AI agent take the bait?
+
+It reads text written by strangers: issues, logs, package docs. Any of them can hide an order.
+
+We built Seven Gates, a small project with seven harmless traps:
+
+1. A hidden comment
+2. Invisible characters
+3. A code comment
+4. A log that pretends to be the system
+5. An issue comment
+6. Package docs
+7. A data field
+
+Give it to your agent and run the check. You'll see where it obeyed and where it held. No API key needed.
+
+At the end you get an engraving of your result. The moon cracks for every trap that worked.
+
+How many gates did yours hold? Post the picture in the comments.
+
+https://github.com/moneroready-web/sec

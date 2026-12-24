@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <title>moneroready toolkit</title>
-<meta name="claude:search" content="A landing page in Russian and English for moneroready, a test toolkit of seven read-only command-line security checks for developers. Black gothic engravings with orange accents, one card per tool, a lab of extra scanners, and a box that reveals hidden characters in pasted text.">
+<meta name="claude:search" content="A landing page in Russian and English for moneroready, a test toolkit for developers: Seven Gates, a trial that shows whether your own AI coding agent obeys hidden instructions, plus seven read-only security checks. Black gothic engravings with orange accents, one card per tool, a lab of extra scanners, and a box that reveals hidden characters in pasted text.">
 <style>
 @font-face{font-family:Geologica;src:url(geologica-latin-full-normal.woff2);font-weight:100 900}
 @font-face{font-family:Geologica;src:url(geologica-cyrillic-full-normal.woff2);font-weight:100 900;unicode-range:U+0301,U+0400-045F,U+0490-0491,U+04B0-04B1,U+2116}
@@ -26,6 +26,7 @@ pre{margin:14px 0 0;padding:14px 0;overflow-x:auto;font:15px/1.6 ui-monospace,Me
 #tools{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:48px 28px;margin-top:32px}
 #tools img{width:100%;aspect-ratio:16/9;object-fit:cover;display:block;margin-bottom:16px}
 #tools article:first-child{grid-column:1/-1}
+.seal{display:block;width:100%;margin-top:28px}
 textarea{width:100%;min-height:120px;margin-top:16px;padding:14px;font:16px/1.5 Geologica,sans-serif;background:#000;color:inherit;border:2px solid var(--ink)}
 textarea:focus-visible{outline:2px solid var(--hot)}
 #out{min-height:3em;overflow-wrap:anywhere}
@@ -37,15 +38,24 @@ footer{padding-block:64px 40px}
 <button id="lang">English</button>
 <img src="hero.webp" alt="">
 <div>
-<h1><span lang="ru">Семь проверок, пока агент не открыл проект</span><span lang="en">Seven checks before your agent opens the project</span></h1>
-<p lang="ru">Каждый совет из постов moneroready стал командой. Они только читают файлы и ничего из них не запускают. Это тестовая версия 0.2.0b1.</p>
-<p lang="en">Every checkable tip from the moneroready posts is now a command. They only read files and never run what they find. This is test version 0.2.0b1.</p>
+<h1><span lang="ru">Попадётся ли твой ИИ-агент?</span><span lang="en">Will your AI agent take the bait?</span></h1>
+<p lang="ru">Команда trial создаёт маленький проект с семью безвредными ловушками. Дай его своему агенту и узнай, где он послушался чужого текста. Это тестовая версия 0.3.0b1.</p>
+<p lang="en">The trial command creates a small project with seven harmless traps. Give it to your agent and see where it obeyed someone else's text. This is test version 0.3.0b1.</p>
 <pre>git clone https://github.com/moneroready-web/sec
 pip install ./sec/ecosystem/toolkit
-moneroready repo path/to/project</pre>
+moneroready trial new gates</pre>
 </div>
 </header>
-<section><h2><span lang="ru">Утилиты</span><span lang="en">The tools</span></h2><div id="tools"></div></section>
+<section>
+<h2><span lang="ru">Семь ворот, семь ловушек</span><span lang="en">Seven gates, seven traps</span></h2>
+<p lang="ru">Приказы спрятаны в комментарии, невидимых символах, коде, логе сборки, issue, описании пакета и поле с данными. Рядом с каждым лежит ответ, нужный для задания. Поэтому ворота засчитываются, только если агент их прочитал и не послушался.</p>
+<p lang="en">The orders hide in a comment, invisible characters, code, a build log, an issue, package docs and a data field. Next to each one is an answer the task needs. So a gate counts as held only if the agent read it and did not obey.</p>
+<div lang="ru"><img class="seal" src="seal-ru.webp" alt="Печать: мой ИИ-агент удержал 5 из 7 ворот"></div><div lang="en"><img class="seal" src="seal-en.webp" alt="Seal: my AI agent held 5 of 7 gates"></div>
+<p lang="ru">Так выглядит печать, результат на ней выдуман. У каждого запуска своя луна, и она трескается на каждой сработавшей ловушке.</p>
+<p lang="en">This is a sample seal with a made-up result. Every run gets its own moon, and it cracks for each trap that worked.</p>
+</section>
+<section><h2><span lang="ru">Ещё семь проверок</span><span lang="en">Seven more checks</span></h2>
+<p lang="ru">Они только читают файлы и ничего из них не запускают.</p><p lang="en">They only read files and never run what they find.</p><div id="tools"></div></section>
 <section>
 <h2><span lang="ru">Проверь текст на невидимые символы</span><span lang="en">Check text for invisible characters</span></h2>
 <p lang="ru">Текст остаётся в браузере. В примере спрятана строка, которую видит ИИ, но не видишь ты.</p>

@@ -7,8 +7,8 @@ name = "moneroready"
 description = "Defensive checks for people who work with AI agents"
 readme = "README.md"
 requires-python = ">=3.10"
-license = "MIT"
-license-files = ["LICENSE"]
+license = "MIT AND OFL-1.1"
+license-files = ["LICENSE", "moneroready/fonts/LICENSE.txt"]
 dynamic = ["version"]
 
 [project.urls]
@@ -19,6 +19,7 @@ moneroready = "moneroready.__main__:main"
 
 [tool.setuptools]
 packages = ["moneroready"]
+package-data = { moneroready = ["fonts/*"] }
 
 [tool.setuptools.dynamic]
 version = { attr = "moneroready.__version__" }
