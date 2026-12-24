@@ -18,8 +18,8 @@ Source = "https://github.com/moneroready-web/sec"
 moneroready = "moneroready.__main__:main"
 
 [tool.setuptools]
-packages = ["moneroready"]
-package-data = { moneroready = ["fonts/*"] }
+packages = ["moneroready", "moneroready.fonts"]
+package-data = { "moneroready.fonts" = ["*"] }
 
 [tool.setuptools.dynamic]
 version = { attr = "moneroready.__version__" }
