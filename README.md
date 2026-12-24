@@ -44,3 +44,5 @@ The security stories that mattered on 24 December 2026, and what to do about eac
 ---
 
 Found a mistake? Open an issue with a link to the source. / Нашли ошибку? Откройте issue со ссылкой на источник.
+
+[MIT License](LICENSE)
