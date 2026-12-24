@@ -1,4 +1,5 @@
-🔥 Cybersecurity: top stories on 24 December
+🏰 Seven threats at the gates
+Cybersecurity, top stories on 24 December
 
 1️⃣ ServiceNow: a zero-day in AI Platform
 CVE-2026-138442 allows code execution without a login. It was exploited before the patch. CISA gave US agencies until December 25. Self-hosted? Update now.

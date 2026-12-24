@@ -1,0 +1,19 @@
+👁 One of these files runs code.
+
+You open someone's repo in an AI agent, and the project's settings may run a command before you have read a single line.
+
+4 checks before you open it 🧵
+---
+1/ Find the files that influence the agent: .claude, .gemini, .cursor, .vscode/tasks.json, .mcp.json, AGENTS.md.
+
+They are not malicious in themselves. But you need to read them.
+---
+2/ Look for autorun: hooks, SessionStart, runOn: folderOpen.
+
+Read every command and every script it calls.
+---
+3/ Check for invisible characters in .md and .json. A human can't see them, but a model reads them.
+---
+4/ Don't trust the commit date, it is easy to fake. In your own repo, check the push time.
+
+Ready-to-run commands: https://github.com/moneroready-web/sec #AI #infosec

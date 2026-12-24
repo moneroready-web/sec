@@ -1,4 +1,4 @@
-🔥 Cybersecurity on 24 December: a ServiceNow zero-day, 9,100 malicious AI agent skills, a worm in agent configs, a skimmer at DigiCert and phishing that gets past MFA.
+🏰 Seven threats at the gates, 24 December: a ServiceNow zero-day, 9,100 malicious AI agent skills, a worm in agent configs, a skimmer at DigiCert and phishing that gets past MFA.
 
 The short version 🧵 #infosec
 ---

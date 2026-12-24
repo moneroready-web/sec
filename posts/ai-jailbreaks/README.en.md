@@ -1,6 +1,6 @@
 # Why AI jailbreaks are dangerous
 
-![Broken concentric rings with a white disc escaping through the gap](cover-en.png)
+![A broken iron cage in front of an orange moon](cover-en.png)
 
 [Русская версия](README.md)
 

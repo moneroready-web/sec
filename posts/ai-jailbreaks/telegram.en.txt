@@ -1,4 +1,4 @@
-🧨 Why AI jailbreaks are dangerous
+⛓ Jailbroken AI acts in your name
 
 A jailbroken chatbot says something it shouldn't. A jailbroken AI agent with a terminal, email and tokens can do something it shouldn't. In your name.
 

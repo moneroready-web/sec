@@ -1,6 +1,6 @@
 # Cybersecurity: the top stories on 24 December 2026
 
-![Seven rings, each labelled with one of the stories](cover-en.png)
+![A castle with seven towers under an orange moon](cover-en.png)
 
 [Русская версия](README.md)
 

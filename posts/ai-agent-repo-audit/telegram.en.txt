@@ -1,0 +1,16 @@
+👁 One of these files runs code
+
+You clone someone's project and open it in an AI agent. The agent reads settings from the repository on its own. One of them may be a command that fires before you have read a single line.
+
+Check before you open it:
+
+1️⃣ Agent files: .claude, .gemini, .cursor, .vscode/tasks.json, .mcp.json
+2️⃣ Autorun: hooks, SessionStart, runOn: folderOpen
+3️⃣ Invisible characters in .md and .json
+4️⃣ Push time, not commit date: the date is easy to fake
+
+⚔️ Found a backdoor? Don't open the project, revoke tokens from a clean device and check your other repositories.
+
+Ready-to-run commands: github.com/moneroready-web/sec
+
+#AI #infosec #github #cybersecurity

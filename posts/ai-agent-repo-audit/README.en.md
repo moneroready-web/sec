@@ -1,6 +1,6 @@
 # How to check a repository for AI agent backdoors
 
-![A field of identical black discs, one of them highlighted with a run icon](cover-en.png)
+![Rows of identical knights, one with glowing orange eyes](cover-en.png)
 
 [Русская версия](README.md)
 
@@ -56,3 +56,5 @@ gh api repos/OWNER/REPO/activity --jq '.[] | [.timestamp, .activity_type, .ref, 
 ## Limitations
 
 The check only sees git-tracked files on the current branch. It does not look for malicious code in dependencies or ordinary scripts. An empty result does not prove a project is safe.
+
+Social versions: [Telegram](telegram.en.txt), [X / Twitter](twitter.en.txt)
