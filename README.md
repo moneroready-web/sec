@@ -4,6 +4,19 @@ Practical, defensive notes on cybersecurity and AI agent security, in English an
 
 Практические заметки о кибербезопасности и безопасности ИИ-агентов на английском и русском.
 
+## Check a repository before your AI agent opens it
+
+```bash
+git clone https://github.com/moneroready-web/sec
+python3 sec/repo_audit.py /path/to/repository
+```
+
+`repo_audit.py` lists files that can steer an AI coding agent or run code on their own: Claude Code, Gemini CLI and Cursor hooks, MCP servers, VS Code tasks, devcontainer commands and hidden text. It is one file with no dependencies, needs Python 3.10 or newer, and only reads: it never runs anything from the project.
+
+It exits with `1` if something needs a look and `0` if not, so it works in CI. Add `--json` for machine-readable output. A clean result does not prove a repository is safe: dependencies and ordinary scripts are not checked.
+
+*Сканер показывает файлы, которые могут управлять ИИ-агентом или сами запустить код. [Подробнее по-русски](posts/ai-agent-repo-audit/README.md)*
+
 ## Jailbroken AI acts in your name
 
 [![A broken iron cage in front of an orange moon](posts/ai-jailbreaks/cover-en.png)](posts/ai-jailbreaks/README.en.md)

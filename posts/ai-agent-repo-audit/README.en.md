@@ -6,6 +6,16 @@
 
 AI agents and editors read project files on their own, and some settings run commands. The [AI-Hulud](../2026-12-24/README.en.md#3-ai-hulud-a-worm-in-ai-agent-configs) worm is one example of abuse. Here is a short check to run **before** opening someone else's project in an agent or editor.
 
+## The quick way: one command
+
+[`repo_audit.py`](../../repo_audit.py) runs checks 1–3 at once. It only needs Python 3.10 or newer. The scanner just reads files: it runs nothing from the project and never uses the network.
+
+```bash
+python3 repo_audit.py /path/to/repository
+```
+
+It also finds devcontainer commands, redirected API addresses and automatic approval of MCP servers. The manual version follows.
+
 ## 1. Find files that influence the agent
 
 ```bash
