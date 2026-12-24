@@ -15,31 +15,37 @@ python3 sec/repo_audit.py /path/to/repository
 
 It exits with `1` if something needs a look and `0` if not, so it works in CI. Add `--json` for machine-readable output. A clean result does not prove a repository is safe: dependencies and ordinary scripts are not checked.
 
-*Сканер показывает файлы, которые могут управлять ИИ-агентом или сами запустить код. [Подробнее по-русски](posts/ai-agent-repo-audit/README.md)*
+*Сканер показывает файлы, которые могут управлять ИИ-агентом или сами запустить код. [Подробнее по-русски](ecosystem/texts/ai-agent-repo-audit/README.md)*
+
+## The toolkit and the lab (test version)
+
+Seven checks in one `moneroready` command, a lab that tests them next to five other scanners, a web page and all the texts: **[open the ecosystem folder](ecosystem/README.md)**
+
+*Семь проверок в одной команде `moneroready`, лаборатория с ещё пятью сканерами, страница и все тексты: [папка ecosystem](ecosystem/README.md)*
 
 ## Jailbroken AI acts in your name
 
-[![A broken iron cage in front of an orange moon](posts/ai-jailbreaks/cover-en.png)](posts/ai-jailbreaks/README.en.md)
+[![A broken iron cage in front of an orange moon](ecosystem/texts/ai-jailbreaks/cover-en.png)](ecosystem/texts/ai-jailbreaks/README.en.md)
 
 What changes when a jailbroken model has a terminal, a mailbox and your tokens.
 
-**[Read in English](posts/ai-jailbreaks/README.en.md)** | **[Читать по-русски](posts/ai-jailbreaks/README.md)**
+**[Read in English](ecosystem/texts/ai-jailbreaks/README.en.md)** | **[Читать по-русски](ecosystem/texts/ai-jailbreaks/README.md)**
 
 ## One of these files runs code
 
-[![Rows of identical knights, one with glowing orange eyes](posts/ai-agent-repo-audit/cover-en.png)](posts/ai-agent-repo-audit/README.en.md)
+[![Rows of identical knights, one with glowing orange eyes](ecosystem/texts/ai-agent-repo-audit/cover-en.png)](ecosystem/texts/ai-agent-repo-audit/README.en.md)
 
 Four checks to run before you open someone else's repository in an AI agent.
 
-**[Read in English](posts/ai-agent-repo-audit/README.en.md)** | **[Читать по-русски](posts/ai-agent-repo-audit/README.md)**
+**[Read in English](ecosystem/texts/ai-agent-repo-audit/README.en.md)** | **[Читать по-русски](ecosystem/texts/ai-agent-repo-audit/README.md)**
 
 ## Seven threats at the gates
 
-[![A castle with seven towers under an orange moon](posts/2026-12-24/cover-en.png)](posts/2026-12-24/README.en.md)
+[![A castle with seven towers under an orange moon](ecosystem/texts/2026-12-24/cover-en.png)](ecosystem/texts/2026-12-24/README.en.md)
 
 The security stories that mattered on 24 December 2026, and what to do about each.
 
-**[Read in English](posts/2026-12-24/README.en.md)** | **[Читать по-русски](posts/2026-12-24/README.md)**
+**[Read in English](ecosystem/texts/2026-12-24/README.en.md)** | **[Читать по-русски](ecosystem/texts/2026-12-24/README.md)**
 
 ---
 

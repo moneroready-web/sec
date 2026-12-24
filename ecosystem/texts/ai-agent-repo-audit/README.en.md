@@ -8,7 +8,7 @@ AI agents and editors read project files on their own, and some settings run com
 
 ## The quick way: one command
 
-[`repo_audit.py`](../../repo_audit.py) runs checks 1–3 at once. It only needs Python 3.10 or newer. The scanner just reads files: it runs nothing from the project and never uses the network.
+[`repo_audit.py`](../../../repo_audit.py) runs checks 1–3 at once. It only needs Python 3.10 or newer. The scanner just reads files: it runs nothing from the project and never uses the network.
 
 ```bash
 python3 repo_audit.py /path/to/repository

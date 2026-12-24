@@ -1,0 +1,19 @@
+name: moneroready repo audit
+description: Find configs that can auto-run code or steer an AI coding agent
+inputs:
+  path:
+    description: Folder to check
+    default: .
+  fail-on:
+    description: Lowest level that fails the job, high or medium
+    default: high
+runs:
+  using: composite
+  steps:
+    - shell: bash
+      env:
+        AUDIT_PATH: ${{ inputs.path }}
+        AUDIT_FAIL_ON: ${{ inputs.fail-on }}
+      run: |
+        python="$(command -v python3 || command -v python)"
+        "$python" -I "$GITHUB_ACTION_PATH/moneroready/repo.py" "$AUDIT_PATH" --fail-on "$AUDIT_FAIL_ON"

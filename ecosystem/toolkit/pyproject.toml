@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "moneroready"
+description = "Defensive checks for people who work with AI agents"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "MIT"
+license-files = ["LICENSE"]
+dynamic = ["version"]
+
+[project.urls]
+Source = "https://github.com/moneroready-web/sec"
+
+[project.scripts]
+moneroready = "moneroready.__main__:main"
+
+[tool.setuptools]
+packages = ["moneroready"]
+
+[tool.setuptools.dynamic]
+version = { attr = "moneroready.__version__" }
